@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BARATH — Stone-Ground Spice Powders &amp; Cold-Ground Pastes</title>
+  <meta
+    name="description"
+    content="BARATH crafts small-batch Indian spice powders and fresh cold-ground culinary pastes — from Malabar pepper powder and classic sambar powder to ginger garlic paste."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Announcement Bar -->
+  <div class="announcement-bar" role="region" aria-label="Promotions">
+    <span>Small-batch milled weekly &nbsp;·&nbsp; Free shipping over ₹499 &nbsp;·&nbsp; Use <strong>BARATH10</strong> for 10% off</span>
+  </div>
+
+  <!-- Sticky Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <button class="icon-btn mobile-menu-btn" id="mobileMenuBtn" aria-label="Open menu" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6" />
+          <line x1="3" y1="12" x2="21" y2="12" />
+          <line x1="3" y1="18" x2="21" y2="18" />
+        </svg>
+      </button>
+
+      <a href="#top" class="brand-wordmark" aria-label="BARATH home">
+        BARATH<span class="brand-dot">.</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#shop" data-filter-link="all">Shop All</a>
+        <a href="#shop" data-filter-link="powder">Powders</a>
+        <a href="#shop" data-filter-link="paste">Pastes</a>
+        <a href="#craft">Our Craft</a>
+        <a href="#recipes">Recipes</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="searchToggleBtn" aria-label="Search spices">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="7" />
+            <line x1="21" y1="21" x2="16.65" y2="16.65" />
+          </svg>
+        </button>
+
+        <button class="cart-btn" id="cartOpenBtn" aria-label="Open shopping cart">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" />
+            <path d="M3 6h18" />
+            <path d="M16 10a4 4 0 0 1-8 0" />
+          </svg>
+          <span class="cart-label">Bag</span>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Expandable Header Search Bar -->
+    <div class="header-search-bar" id="headerSearchBar" aria-hidden="true">
+      <div class="container header-search-inner">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <circle cx="11" cy="11" r="7" />
+          <line x1="21" y1="21" x2="16.65" y2="16.65" />
+        </svg>
+        <input
+          type="search"
+          id="headerSearchInput"
+          placeholder="Search pepper powder, sambar, ginger garlic paste, turmeric..."
+          aria-label="Search products"
+        />
+        <button class="icon-btn" id="searchCloseBtn" aria-label="Close search">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-nav-overlay" id="mobileNavOverlay">
+    <nav class="mobile-nav-drawer" aria-label="Mobile navigation">
+      <div class="mobile-nav-top">
+        <span class="brand-wordmark">barath<span class="brand-dot">.</span></span>
+        <button class="icon-btn" id="mobileMenuCloseBtn" aria-label="Close menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+      <div class="mobile-nav-links">
+        <a href="#shop" data-filter-link="all">Shop All (12)</a>
+        <a href="#shop" data-filter-link="powder">Spice Powders (8)</a>
+        <a href="#shop" data-filter-link="paste">Fresh Pastes (4)</a>
+        <a href="#bundle">Essentials Box</a>
+        <a href="#craft">Our Craft</a>
+        <a href="#recipes">Kitchen Recipes</a>
+        <a href="#reviews">Reviews</a>
+      </div>
+      <div class="mobile-nav-footer">
+        <p>Owner: <strong>MUHAMMED ALI</strong></p>
+        <p class="muted">WhatsApp: +91 7012983623</p>
+      </div>
+    </nav>
+  </div>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-media">
+        <img
+          src="images/hero-spices.jpg"
+          alt="Bowls of freshly ground black pepper powder, sambar powder, turmeric, chili powder, and ginger garlic paste on warm stone"
+          class="hero-img"
+        />
+        <div class="hero-scrim"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-copy">
+          <p class="eyebrow eyebrow-light">Single-Origin Indian Pantry</p>
+          <h1>Honest aroma.<br /><em>Freshly</em> ground.</h1>
+          <p class="hero-lead">
+            Small-batch spice powders and cold-ground culinary pastes — stone-milled from Malabar peppercorns, Erode turmeric, sun-dried chilies, and farm-fresh ginger &amp; garlic.
+          </p>
+          <div class="hero-ctas">
+            <a href="#shop" class="btn btn-primary" data-filter-link="all">Shop the Pantry</a>
+            <a href="#shop" class="btn btn-outline-light" data-filter-link="paste">Explore Pastes</a>
+          </div>
+          <div class="hero-metrics">
+            <span><strong>100%</strong> Pure spices</span>
+            <span class="sep" aria-hidden="true"></span>
+            <span><strong>0%</strong> Artificial color</span>
+            <span class="sep" aria-hidden="true"></span>
+            <span><strong>48 hr</strong> Harvest-to-seal</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust Pillars Strip -->
+    <section class="pillars" aria-label="Brand standards">
+      <div class="container pillars-grid">
+        <div class="pillar">
+          <span class="pillar-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z" />
+              <path d="m9 12 2 2 4-4" />
+            </svg>
+          </span>
+          <div>
+            <h3>Single-Origin Sourcing</h3>
+            <p>Direct lots from Malabar, Erode &amp; Guntur growers.</p>
+          </div>
+        </div>
+        <div class="pillar">
+          <span class="pillar-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="9" />
+              <circle cx="12" cy="12" r="3" />
+              <path d="M12 3v6M12 15v6M3 12h6M15 12h6" />
+            </svg>
+          </span>
+          <div>
+            <h3>Slow Stone-Ground</h3>
+            <p>Low-heat milling locks in natural volatile oils.</p>
+          </div>
+        </div>
+        <div class="pillar">
+          <span class="pillar-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" />
+              <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+            </svg>
+          </span>
+          <div>
+            <h3>Cold-Ground Pastes</h3>
+            <p>Crisp ginger, garlic &amp; herbs with zero starch fillers.</p>
+          </div>
+        </div>
+        <div class="pillar">
+          <span class="pillar-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4" />
+              <circle cx="12" cy="12" r="4" />
+            </svg>
+          </span>
+          <div>
+            <h3>Roasted Fresh Weekly</h3>
+            <p>Sealed in aroma-lock jars within 48 hours of grinding.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Signature Trio Spotlight -->
+    <section class="section signature-section reveal">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">House Icons</p>
+            <h2>Where every barath kitchen starts</h2>
+          </div>
+          <a href="#shop" class="text-link" data-filter-link="all">
+            View all 12 staples
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <line x1="5" y1="12" x2="19" y2="12" />
+              <polyline points="12 5 19 12 12 19" />
+            </svg>
+          </a>
+        </div>
+        <div class="signature-grid" id="signatureGrid"></div>
+      </div>
+    </section>
+
+    <!-- Full Shop Catalog -->
+    <section class="section shop-section" id="shop">
+      <div class="container">
+        <div class="section-head section-head-center">
+          <p class="eyebrow">The Pantry</p>
+          <h2>Powders &amp; Fresh Pastes</h2>
+          <p class="section-sub">
+            From daily sambar and black pepper staples to vibrant herb and garlic pastes — milled for depth, color, and clean aroma.
+          </p>
+        </div>
+
+        <!-- Controls Toolbar -->
+        <div class="catalog-toolbar">
+          <div class="filter-tabs" role="tablist" aria-label="Filter by category">
+            <button class="filter-tab active" data-category="all" role="tab" aria-selected="true">
+              All <span class="tab-count" id="countAll">12</span>
+            </button>
+            <button class="filter-tab" data-category="powder" role="tab" aria-selected="false">
+              Spice Powders <span class="tab-count" id="countPowders">8</span>
+            </button>
+            <button class="filter-tab" data-category="paste" role="tab" aria-selected="false">
+              Fresh Pastes <span class="tab-count" id="countPastes">4</span>
+            </button>
+          </div>
+
+          <div class="toolbar-right">
+            <div class="inline-search">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <circle cx="11" cy="11" r="7" />
+                <line x1="21" y1="21" x2="16.65" y2="16.65" />
+              </svg>
+              <input
+                type="search"
+                id="catalogSearchInput"
+                placeholder="Filter by name or note..."
+                aria-label="Filter products"
+              />
+            </div>
+
+            <select id="sortSelect" class="sort-select" aria-label="Sort products">
+              <option value="featured">Sort: Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="heat-desc">Heat: Boldest First</option>
+              <option value="name-asc">Name: A to Z</option>
+            </select>
+          </div>
+        </div>
+
+        <p class="results-meta" id="resultsMeta">Showing 12 pantry items</p>
+
+        <!-- Product Grid -->
+        <div class="product-grid" id="productGrid"></div>
+
+        <!-- Empty State -->
+        <div class="empty-state hidden" id="emptyState">
+          <p class="empty-title">No spices match your search.</p>
+          <p class="muted">Try searching for pepper, sambar, turmeric, tamarind, or garlic.</p>
+          <button class="btn btn-secondary" id="resetFiltersBtn">Reset Filters</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Essentials Bundle Banner -->
+    <section class="bundle-section reveal" id="bundle">
+      <div class="container bundle-inner">
+        <div class="bundle-copy">
+          <p class="eyebrow eyebrow-gold">Curated Pantry Box · Save 18%</p>
+          <h2>The Everyday Essentials Box</h2>
+          <p class="bundle-desc">
+            Five core jars crafted to anchor your weekday cooking — one aromatic roast at a time.
+          </p>
+          <ul class="bundle-list">
+            <li>Malabar Black Pepper Powder (100g)</li>
+            <li>Classic Sambar Powder (250g)</li>
+            <li>Fresh Ginger Garlic Paste (200g)</li>
+            <li>Erode Turmeric Powder (100g)</li>
+            <li>Heritage Rasam Powder (100g)</li>
+          </ul>
+          <div class="bundle-action">
+            <div class="bundle-price">
+              <span class="price-now">₹749</span>
+              <span class="price-was">₹915</span>
+            </div>
+            <button class="btn btn-gold" id="addBundleBtn">Add Box to Bag</button>
+          </div>
+        </div>
+        <div class="bundle-visual">
+          <div class="bundle-collage">
+            <img src="images/pepper-powder.jpg" alt="Black Pepper Powder" class="collage-img collage-a" loading="lazy" />
+            <img src="images/sambar-powder.jpg" alt="Sambar Powder" class="collage-img collage-b" loading="lazy" />
+            <img src="images/ginger-garlic-paste.jpg" alt="Ginger Garlic Paste" class="collage-img collage-c" loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Craft Story -->
+    <section class="section craft-section reveal" id="craft">
+      <div class="container craft-grid">
+        <div class="craft-media">
+          <img
+            src="images/story-craft.jpg"
+            alt="Traditional stone mortar, brass uruli with roasted red chilies and curry leaves in morning sunlight"
+            loading="lazy"
+          />
+          <div class="craft-caption">Roasted slow over gentle heat before cold-milling.</div>
+        </div>
+        <div class="craft-copy">
+          <p class="eyebrow">Our Craft</p>
+          <h2>Rooted in patience, milled for today.</h2>
+          <p>
+            Great spice powders shouldn't smell dusty and fresh pastes shouldn't taste sour from synthetic preservatives. At <strong>barath</strong>, we treat every peppercorn, red chili, clove, and ginger rhizome like a seasonal ingredient.
+          </p>
+          <p>
+            Whole seeds are dry-roasted in cast-iron drums in small runs, cooled naturally to trap their essential oils, and stone-ground to the exact texture each dish calls for — coarse crack for pepper, silky bloom for turmeric, bright velvety swirl for ginger garlic paste.
+          </p>
+          <div class="craft-stats">
+            <div class="stat">
+              <span class="stat-num">12</span>
+              <span class="stat-label">Small-batch powders &amp; pastes</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">8</span>
+              <span class="stat-label">Partner farming estates</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">0%</span>
+              <span class="stat-label">Fillers, starch, or dyes</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Recipes & Pairings -->
+    <section class="section recipes-section reveal" id="recipes">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">From Our Kitchen</p>
+            <h2>Weeknight dishes, elevated</h2>
+          </div>
+          <p class="section-head-note">Tap any dish to view the full method and add its matching barath jars in one click.</p>
+        </div>
+        <div class="recipes-grid" id="recipesGrid"></div>
+      </div>
+    </section>
+
+    <!-- Reviews -->
+    <section class="section reviews-section reveal" id="reviews">
+      <div class="container">
+        <div class="section-head section-head-center">
+          <p class="eyebrow">Loved in Home Kitchens</p>
+          <h2>Real aroma, noticed on the first spoon</h2>
+        </div>
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>
+              “The sambar powder smells just like my grandmother's weekend roast — deep roasted dal and curry leaf aroma the second it hits hot oil.”
+            </blockquote>
+            <div class="reviewer">
+              <strong>Priya Narayanan</strong>
+              <span>Chennai · Verified Buyer</span>
+            </div>
+          </article>
+          <article class="review-card">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>
+              “Finally a ginger garlic paste that actually tastes freshly crushed instead of vinegary. It has completely saved our weeknight dinners.”
+            </blockquote>
+            <div class="reviewer">
+              <strong>Arjun Menon</strong>
+              <span>Bengaluru · Verified Buyer</span>
+            </div>
+          </article>
+          <article class="review-card">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>
+              “Barath's Malabar pepper powder has real citrusy warmth and bite. A pinch over eggs or pepper rasam changes everything.”
+            </blockquote>
+            <div class="reviewer">
+              <strong>Kavitha Subramanian</strong>
+              <span>Coimbatore · Verified Buyer</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter-section">
+      <div class="container newsletter-inner">
+        <div>
+          <p class="eyebrow eyebrow-light">The Spice Dispatch</p>
+          <h2>Fresh harvest alerts &amp; heirloom recipes.</h2>
+          <p class="newsletter-sub">Occasional notes when a new roast batch leaves the mill. No clutter.</p>
+        </div>
+        <form class="newsletter-form" id="newsletterForm" novalidate>
+          <input
+            type="email"
+            id="newsletterEmail"
+            placeholder="you@example.com"
+            aria-label="Email address"
+            required
+          />
+          <button type="submit" class="btn btn-gold">Join Us</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="brand-wordmark brand-wordmark-light">barath<span class="brand-dot">.</span></a>
+        <p>
+          Single-origin spice powders and cold-ground culinary pastes roasted and packed in small batches for everyday Indian cooking.
+        </p>
+        <p class="footer-badge">100% Natural · No Artificial Colors · Small Batch</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Pantry</h4>
+        <a href="#shop" data-filter-link="all">Shop All</a>
+        <a href="#shop" data-filter-link="powder">Spice Powders</a>
+        <a href="#shop" data-filter-link="paste">Fresh Pastes</a>
+        <a href="#bundle">Essentials Box</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <a href="#craft">Our Craft</a>
+        <a href="#recipes">Recipes</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#top">Back to Top</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <p><strong>MUHAMMED ALI</strong> (Owner)</p>
+        <p><a href="tel:+917012983623">+91 7012983623</a></p>
+        <p><a href="https://wa.me/917012983623?text=Hello%20MUHAMMED%20ALI%2C%20I%20would%20like%20to%20order%20from%20barath." target="_blank" rel="noopener noreferrer">WhatsApp Order · 7012983623</a></p>
+        <p class="footer-hours">Mon–Sat · 9am to 6pm IST</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 barath Spices &amp; Pastes. All rights reserved.</span>
+      <span class="muted">Direct orders via WhatsApp · Owner: MUHAMMED ALI</span>
+    </div>
+  </footer>
+
+  <!-- Product Quick View Modal -->
+  <div class="modal-backdrop" id="productModalBackdrop" aria-hidden="true">
+    <div class="modal-dialog product-modal" role="dialog" aria-modal="true" aria-labelledby="modalProductTitle">
+      <button class="modal-close" id="productModalClose" aria-label="Close product details">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+      <div class="product-modal-grid" id="productModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Recipe Modal -->
+  <div class="modal-backdrop" id="recipeModalBackdrop" aria-hidden="true">
+    <div class="modal-dialog recipe-modal" role="dialog" aria-modal="true" aria-labelledby="recipeModalTitle">
+      <button class="modal-close" id="recipeModalClose" aria-label="Close recipe">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+      <div class="recipe-modal-body" id="recipeModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Slide-out Cart Drawer -->
+  <div class="drawer-backdrop" id="cartBackdrop" aria-hidden="true">
+    <aside class="cart-drawer" role="dialog" aria-modal="true" aria-label="Shopping bag">
+      <div class="cart-drawer-header">
+        <div>
+          <h2>Your Bag</h2>
+          <p class="muted" id="cartSubtitle">0 items</p>
+        </div>
+        <button class="icon-btn" id="cartCloseBtn" aria-label="Close bag">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="shipping-progress" id="shippingProgress">
+        <p id="shippingText">Add <strong>₹499</strong> more for free shipping.</p>
+        <div class="progress-track">
+          <div class="progress-fill" id="shippingBar"></div>
+        </div>
+      </div>
+
+      <div class="cart-items" id="cartItems"></div>
+
+      <div class="cart-drawer-footer" id="cartFooter">
+        <form class="promo-row" id="promoForm">
+          <input type="text" id="promoInput" placeholder="Promo code (try BARATH10)" aria-label="Promo code" />
+          <button type="submit" class="btn btn-secondary btn-sm">Apply</button>
+        </form>
+        <p class="promo-msg" id="promoMsg"></p>
+
+        <div class="cart-totals">
+          <div class="total-row">
+            <span>Subtotal</span>
+            <span id="cartSubtotal">₹0</span>
+          </div>
+          <div class="total-row hidden" id="discountRow">
+            <span>Discount (<span id="discountLabel">BARATH10</span>)</span>
+            <span class="discount-val" id="cartDiscount">−₹0</span>
+          </div>
+          <div class="total-row">
+            <span>Shipping</span>
+            <span id="cartShipping">₹49</span>
+          </div>
+          <div class="total-row total-grand">
+            <span>Total</span>
+            <span id="cartTotal">₹0</span>
+          </div>
+        </div>
+
+        <button class="btn btn-whatsapp btn-full" id="checkoutBtn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.07-1.13.1-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.17-4.94-4.36-.14-.19-1.18-1.57-1.18-2.99 0-1.42.74-2.12 1.01-2.41.26-.29.58-.36.77-.36h.55c.18 0 .42-.07.65.49.24.58.82 2 .89 2.14.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.12.59.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.41.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.65-.14.26.1 1.68.79 1.97.94.29.14.48.22.55.34.07.12.07.7-.17 1.38z" />
+          </svg>
+          Order on WhatsApp
+        </button>
+      </div>
+    </aside>
+  </div>
+
+  <!-- WhatsApp Order Details Modal -->
+  <div class="modal-backdrop" id="checkoutModalBackdrop" aria-hidden="true">
+    <div class="modal-dialog checkout-modal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+      <button class="modal-close" id="checkoutModalClose" aria-label="Close order modal">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+
+      <div id="checkoutFormView">
+        <div class="wa-badge-circle" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.07-1.13.1-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.17-4.94-4.36-.14-.19-1.18-1.57-1.18-2.99 0-1.42.74-2.12 1.01-2.41.26-.29.58-.36.77-.36h.55c.18 0 .42-.07.65.49.24.58.82 2 .89 2.14.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.12.59.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.41.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.65-.14.26.1 1.68.79 1.97.94.29.14.48.22.55.34.07.12.07.7-.17 1.38z" />
+          </svg>
+        </div>
+        <h2 id="checkoutTitle">Send Order via WhatsApp</h2>
+        <p class="checkout-recipient">Direct to <strong>MUHAMMED ALI</strong> · +91 7012983623</p>
+
+        <form id="whatsappOrderForm" class="wa-form" novalidate>
+          <div class="form-field">
+            <label for="custName">Your Name *</label>
+            <input type="text" id="custName" placeholder="e.g., Rahul Nair" required />
+          </div>
+          <div class="form-field">
+            <label for="custPhone">Phone Number</label>
+            <input type="tel" id="custPhone" placeholder="e.g., 98400 00000" />
+          </div>
+          <div class="form-field">
+            <label for="custAddress">Delivery Address *</label>
+            <textarea id="custAddress" rows="2" placeholder="House / Flat, Street, Area, PIN" required></textarea>
+          </div>
+          <div class="form-field">
+            <label for="custNotes">Order Notes (optional)</label>
+            <input type="text" id="custNotes" placeholder="e.g., Evening delivery preferred" />
+          </div>
+          <div class="checkout-summary" id="checkoutFormSummary"></div>
+          <button type="submit" class="btn btn-whatsapp btn-full">Send Order to MUHAMMED ALI</button>
+        </form>
+      </div>
+
+      <div id="checkoutSuccessView" class="hidden">
+        <div class="checkout-icon" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="20 6 9 17 4 12" />
+          </svg>
+        </div>
+        <h2>Ready on WhatsApp!</h2>
+        <p class="muted" id="checkoutOrderRef">Order #BRT-0000</p>
+        <p class="checkout-desc">
+          Your order is prepared for <strong>MUHAMMED ALI</strong> (<strong>+91 7012983623</strong>). Just tap <strong>Send</strong> inside WhatsApp to confirm.
+        </p>
+        <div class="checkout-summary" id="checkoutSummary"></div>
+        <div class="checkout-actions">
+          <a id="waDirectLink" class="btn btn-whatsapp btn-full" target="_blank" rel="noopener noreferrer">Open WhatsApp Again</a>
+          <button type="button" class="btn btn-secondary btn-full" id="copyOrderBtn">Copy Order Message</button>
+          <button type="button" class="text-link checkout-continue-link" id="checkoutDoneBtn">Continue Browsing</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating WhatsApp Button -->
+  <a
+    href="https://wa.me/917012983623?text=Hello%20MUHAMMED%20ALI%2C%20I%20would%20like%20to%20enquire%20about%20barath%20spices%20and%20pastes."
+    class="wa-fab"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Order on WhatsApp with MUHAMMED ALI"
+    title="WhatsApp: MUHAMMED ALI (+91 7012983623)"
+  >
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.07-1.13.1-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.17-4.94-4.36-.14-.19-1.18-1.57-1.18-2.99 0-1.42.74-2.12 1.01-2.41.26-.29.58-.36.77-.36h.55c.18 0 .42-.07.65.49.24.58.82 2 .89 2.14.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.12.59.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.41.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.65-.14.26.1 1.68.79 1.97.94.29.14.48.22.55.34.07.12.07.7-.17 1.38z" />
+    </svg>
+    <span>WhatsApp Order</span>
+  </a>
+
+  <!-- Toast Container -->
+  <div class="toast-container" id="toastContainer" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
